@@ -1,0 +1,21 @@
+{
+  "primary": "#23453a",
+  "primaryDark": "#18372e",
+  "primarySoft": "#e8ede6",
+  "accent": "#bc7255",
+  "accentSoft": "#d8aa8c",
+  "canvas": "#f7f6f1",
+  "surface": "#ffffff",
+  "surfaceSoft": "#eeeee7",
+  "surfaceMuted": "#f0efe9",
+  "hero": "#e7e7dc",
+  "ink": "#23322d",
+  "textStrong": "#34443b",
+  "textSecondary": "#526158",
+  "muted": "#79827b",
+  "line": "#e8e6de",
+  "success": "#52725c",
+  "error": "#9b4d3a",
+  "errorSoft": "#fbefec",
+  "rating": "#bb7856"
+}
